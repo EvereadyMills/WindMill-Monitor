@@ -1,4 +1,48 @@
 {
+    "SF 042": {
+        "name": "SF 042",
+        "status": "Running",
+        "ws": "2.9",
+        "kw": "-2.0",
+        "rrpm": "18.53",
+        "grpm": "1142.74",
+        "location": "Theni",
+        "htsc": "059224760045",
+        "order": 3
+    },
+    "SF 154": {
+        "name": "SF 154",
+        "status": "Pause",
+        "ws": "3.3",
+        "kw": "-0.6",
+        "rrpm": "0.11",
+        "grpm": "2.39",
+        "location": "Theni",
+        "htsc": "059224760064",
+        "order": 5
+    },
+    "SF 523": {
+        "name": "SF 523",
+        "status": "Running",
+        "ws": "2.9",
+        "kw": "7.7",
+        "rrpm": "19.17",
+        "grpm": "1181.84",
+        "location": "Palladam",
+        "htsc": "039224391808",
+        "order": 7
+    },
+    "SF 151": {
+        "name": "SF 151",
+        "status": "Running",
+        "ws": "3.4",
+        "kw": "2.4",
+        "rrpm": "20.33",
+        "grpm": "1250.25",
+        "location": "Theni",
+        "htsc": "059224760060",
+        "order": 4
+    },
     "SF 1023": {
         "name": "SF 1023",
         "status": "Emergency",
@@ -10,103 +54,59 @@
         "htsc": "039224391942",
         "order": 9
     },
-    "SF 1019": {
-        "name": "SF 1019",
+    "SF 1078": {
+        "name": "SF 1078",
         "status": "Running",
-        "ws": "2.6",
-        "kw": "-0.6",
-        "rrpm": "0.00",
-        "grpm": "-0.09",
-        "location": "Palladam",
-        "htsc": "039224391943",
-        "order": 10
-    },
-    "SF 151": {
-        "name": "SF 151",
-        "status": "Running",
-        "ws": "2.5",
+        "ws": "2.3",
         "kw": "-1.2",
-        "rrpm": "0.11",
-        "grpm": "-0.09",
-        "location": "Theni",
-        "htsc": "059224760060",
-        "order": 4
-    },
-    "SF 523": {
-        "name": "SF 523",
-        "status": "Running",
-        "ws": "2.5",
-        "kw": "-0.4",
-        "rrpm": "0.04",
-        "grpm": "4.80",
+        "rrpm": "15.82",
+        "grpm": "981.29",
         "location": "Palladam",
-        "htsc": "039224391808",
-        "order": 7
+        "htsc": "039224391941",
+        "order": 8
     },
     "SF 244": {
         "name": "SF 244",
-        "status": "Emergency",
-        "ws": "1.2",
-        "kw": "-0.3",
-        "rrpm": "0.00",
-        "grpm": "0.00",
+        "status": "Running",
+        "ws": "5.3",
+        "kw": "133.3",
+        "rrpm": "19.08",
+        "grpm": "1189.65",
         "location": "Palladam",
         "htsc": "039224391807",
         "order": 6
     },
+    "SF 175": {
+        "name": "SF 175",
+        "status": "Running",
+        "ws": "2.6",
+        "kw": "-0.8",
+        "rrpm": "17.22",
+        "grpm": "1064.61",
+        "location": "Theni",
+        "htsc": "059224760030",
+        "order": 1
+    },
     "SF 101": {
         "name": "SF 101",
         "status": "Running",
-        "ws": "1.0",
-        "kw": "-0.6",
-        "rrpm": "0.10",
+        "ws": "2.0",
+        "kw": "-0.7",
+        "rrpm": "0.00",
         "grpm": "0.00",
         "location": "Theni",
         "htsc": "059224760031",
         "order": 2
     },
-    "SF 1078": {
-        "name": "SF 1078",
+    "SF 1019": {
+        "name": "SF 1019",
         "status": "Running",
-        "ws": "2.4",
-        "kw": "-0.7",
-        "rrpm": "0.10",
-        "grpm": "1.60",
+        "ws": "3.3",
+        "kw": "-1.9",
+        "rrpm": "16.97",
+        "grpm": "1045.59",
         "location": "Palladam",
-        "htsc": "039224391941",
-        "order": 8
-    },
-    "SF 042": {
-        "name": "SF 042",
-        "status": "Running",
-        "ws": "1.1",
-        "kw": "-2.0",
-        "rrpm": "0.00",
-        "grpm": "-0.09",
-        "location": "Theni",
-        "htsc": "059224760045",
-        "order": 3
-    },
-    "SF 175": {
-        "name": "SF 175",
-        "status": "Running",
-        "ws": "1.7",
-        "kw": "-0.8",
-        "rrpm": "0.16",
-        "grpm": "0.09",
-        "location": "Theni",
-        "htsc": "059224760030",
-        "order": 1
-    },
-    "SF 154": {
-        "name": "SF 154",
-        "status": "Running",
-        "ws": "2.7",
-        "kw": "-1.2",
-        "rrpm": "1.52",
-        "grpm": "98.48",
-        "location": "Theni",
-        "htsc": "059224760064",
-        "order": 5
+        "htsc": "039224391943",
+        "order": 10
     }
 }
