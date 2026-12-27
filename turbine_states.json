@@ -1,36 +1,47 @@
 {
+    "SF 042": {
+        "name": "SF 042",
+        "status": "Running",
+        "ws": "2.3",
+        "kw": "-1.9",
+        "rrpm": "14.91",
+        "grpm": "925.37",
+        "location": "Theni",
+        "htsc": "059224760045",
+        "order": 3
+    },
+    "SF 523": {
+        "name": "SF 523",
+        "status": "Running",
+        "ws": "2.3",
+        "kw": "-0.9",
+        "rrpm": "0.07",
+        "grpm": "4.35",
+        "location": "Palladam",
+        "htsc": "039224391808",
+        "order": 7
+    },
     "SF 101": {
         "name": "SF 101",
         "status": "Running",
         "ws": "2.5",
-        "kw": "-3.3",
-        "rrpm": "18.79",
-        "grpm": "1168.50",
+        "kw": "-1.2",
+        "rrpm": "0.02",
+        "grpm": "1.80",
         "location": "Theni",
         "htsc": "059224760031",
         "order": 2
     },
-    "SF 154": {
-        "name": "SF 154",
-        "status": "Pause",
-        "ws": "3.4",
-        "kw": "-0.5",
-        "rrpm": "0.27",
-        "grpm": "16.50",
-        "location": "Theni",
-        "htsc": "059224760064",
-        "order": 5
-    },
-    "SF 244": {
-        "name": "SF 244",
+    "SF 1078": {
+        "name": "SF 1078",
         "status": "Running",
-        "ws": "4.5",
-        "kw": "55.5",
-        "rrpm": "18.95",
-        "grpm": "1177.00",
+        "ws": "2.6",
+        "kw": "-1.4",
+        "rrpm": "0.00",
+        "grpm": "0.00",
         "location": "Palladam",
-        "htsc": "039224391807",
-        "order": 6
+        "htsc": "039224391941",
+        "order": 8
     },
     "SF 1023": {
         "name": "SF 1023",
@@ -43,70 +54,59 @@
         "htsc": "039224391942",
         "order": 9
     },
-    "SF 1019": {
-        "name": "SF 1019",
+    "SF 244": {
+        "name": "SF 244",
         "status": "Running",
-        "ws": "5.0",
-        "kw": "23.9",
-        "rrpm": "20.20",
-        "grpm": "1249.69",
+        "ws": "2.3",
+        "kw": "-1.1",
+        "rrpm": "0.22",
+        "grpm": "10.52",
         "location": "Palladam",
-        "htsc": "039224391943",
-        "order": 10
+        "htsc": "039224391807",
+        "order": 6
     },
-    "SF 1078": {
-        "name": "SF 1078",
-        "status": "Running",
-        "ws": "3.0",
-        "kw": "1.0",
-        "rrpm": "19.22",
-        "grpm": "1185.38",
-        "location": "Palladam",
-        "htsc": "039224391941",
-        "order": 8
+    "SF 154": {
+        "name": "SF 154",
+        "status": "Pause",
+        "ws": "1.8",
+        "kw": "-0.6",
+        "rrpm": "0.03",
+        "grpm": "1.07",
+        "location": "Theni",
+        "htsc": "059224760064",
+        "order": 5
     },
     "SF 151": {
         "name": "SF 151",
         "status": "Running",
-        "ws": "2.8",
-        "kw": "-1.9",
-        "rrpm": "18.91",
-        "grpm": "1160.95",
+        "ws": "1.9",
+        "kw": "-1.3",
+        "rrpm": "14.63",
+        "grpm": "904.17",
         "location": "Theni",
         "htsc": "059224760060",
         "order": 4
     },
-    "SF 042": {
-        "name": "SF 042",
-        "status": "Running",
-        "ws": "3.6",
-        "kw": "11.6",
-        "rrpm": "20.17",
-        "grpm": "1249.80",
-        "location": "Theni",
-        "htsc": "059224760045",
-        "order": 3
-    },
     "SF 175": {
         "name": "SF 175",
         "status": "Running",
-        "ws": "2.9",
-        "kw": "0.0",
-        "rrpm": "19.53",
-        "grpm": "1206.19",
+        "ws": "2.1",
+        "kw": "-0.8",
+        "rrpm": "14.43",
+        "grpm": "898.47",
         "location": "Theni",
         "htsc": "059224760030",
         "order": 1
     },
-    "SF 523": {
-        "name": "SF 523",
+    "SF 1019": {
+        "name": "SF 1019",
         "status": "Running",
-        "ws": "7.1",
-        "kw": "199.9",
-        "rrpm": "19.80",
-        "grpm": "1222.48",
+        "ws": "3.0",
+        "kw": "-0.6",
+        "rrpm": "1.58",
+        "grpm": "99.09",
         "location": "Palladam",
-        "htsc": "039224391808",
-        "order": 7
+        "htsc": "039224391943",
+        "order": 10
     }
 }
